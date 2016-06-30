@@ -1,4 +1,4 @@
-Code challeng
+# Code challenge
 
 Create an Android application that displays information received over the network.
 
@@ -23,7 +23,7 @@ The response represents a list of “Guide” objects:
   }
 
 
-Milestones
+# Milestones
 Spend no more than an hour completing as many of these steps as possible.
 
 Retrieve and print out the data received from the url above.

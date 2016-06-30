@@ -1,0 +1,1 @@
+Example of a simple application, that will read and parse a Json file to show it as a list.
